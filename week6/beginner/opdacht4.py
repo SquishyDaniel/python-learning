@@ -13,7 +13,6 @@ class Persoon:
         print(f"Hoi ik ben {self.lengte}m lang!")
 
 
-
 nm = Persoon("Daniël", "21", "1.67")
 nm.info()
 
