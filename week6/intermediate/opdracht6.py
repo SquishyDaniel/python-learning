@@ -24,14 +24,6 @@ klant5 = Klant("5", "Fred", "0655555555")
 klanten_lijst.append(klant5)
 
 
-def __str__():
-    for i in klanten_lijst:
-        return f" id = {i.klanten_id},\n naam = {i.naam},\n telefoonnummer = {i.telefoonnummer} \n"
-print()
-
-#Kom hier later nog op terug om te fixen
-
-
 
 
 
